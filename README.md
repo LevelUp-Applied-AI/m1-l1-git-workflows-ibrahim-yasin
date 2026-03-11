@@ -1,41 +1,99 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/FdVrU54p)
-# [Project Title — e.g., Hospital Admission Records Analysis]
+# Hospital Admission Records Analysis
 
-> **Lab 1 starter repo** — Replace the heading above with your project title. Team member names are not part of the lab — they go in Section 2 of your completed README in the integration task.
+## 1. Project Title
 
----
+Hospital Admission Records Analysis
 
-## Project Overview
+## 2. Team Members
 
-TODO: Write 2–3 sentences describing what this project does and who it is for.
+* Ibrahim Yasin
+* Amer Almajali
+* Bashar Albdour
 
----
+## 3. Project Overview
 
-## Setup Instructions
+This project analyzes hospital admission records to better understand patterns in patient intake and healthcare utilization. The goal is to help healthcare analysts and decision-makers explore trends such as admission frequency, patient demographics, and common admission causes. The final output will include cleaned datasets and basic analysis that can be extended by future contributors.
 
-TODO: Complete these setup steps after creating your `requirements.txt`:
+## 4. Data Sources
+
+This project uses hospital admission datasets containing information about patient admissions, admission dates, and related healthcare details used for exploratory analysis and future modeling work.
+
+Data is not tracked in this repository. See the setup instructions below
+for how to obtain and place the data files before running any analysis.
+
+Expected data location:
+
+data/raw/admissions.csv
+
+Contributors should place the dataset inside the `data/raw/` directory before running any analysis scripts.
+
+## 5. Setup Instructions
+
+Clone the repository and move into the project directory:
+
+```bash
+git clone <repo-url>
+cd <repo-name>
+```
+
+Create a Python virtual environment:
 
 ```bash
 python -m venv .venv
-
-# Activate — choose the command for your OS:
-# Mac / Linux:      source .venv/bin/activate
-# Windows Git Bash: source .venv/Scripts/activate
-# Windows CMD:      .venv\Scripts\activate.bat
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-
-pip install -r requirements.txt
-python test_environment.py    # should print "Environment OK"
 ```
 
----
+Activate the environment depending on your platform:
 
-## Contributing
+```bash
+# Mac / Linux
+source .venv/bin/activate
 
-- Branch naming: `setup/`, `feature/`, `fix/`
-- Open a PR to `main` for all changes
-- Commit messages: imperative mood, ≤ 50 characters
+# Windows Git Bash
+source .venv/Scripts/activate
 
----
+# Windows CMD
+.venv\Scripts\activate.bat
 
-*Starter file for Lab 1 — lab-1-git-workflows | aispire-14005*
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+```
+
+Install project dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Verify the environment setup:
+
+```bash
+python test_environment.py
+```
+
+If the setup is successful, the script will confirm that the Python environment and dependencies are configured correctly.
+
+## 6. Project Structure
+
+project-name/
+├── README.md             — Project overview and setup instructions
+├── CHANGELOG.md          — Record of notable changes
+├── AGENTS.md             — AI contribution policy
+├── requirements.txt      — Python dependencies
+├── setup.sh              — Automated environment setup script
+├── test_environment.py   — Environment validation
+├── .gitignore            — Files excluded from version control
+├── src/                  — Production source code (importable modules)
+├── notebooks/            — Exploratory analysis notebooks
+├── data/                 — Data directory (contents not committed to Git)
+│   └── raw/              — Original unmodified data files
+└── tests/                — Automated tests
+
+## 7. Running the Project
+
+After completing the setup instructions and activating the virtual environment, you can run the environment test to ensure everything is configured correctly:
+
+```bash
+python test_environment.py
+```
+
+Future analysis scripts will be added to process the hospital admission data and generate insights from the dataset.
